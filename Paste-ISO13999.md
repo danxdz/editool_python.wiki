@@ -1,12 +1,14 @@
 Copy tool details from website and paste it directly:
 
-
-![sseco tool details](https://github.com/danxdz/editool_python/blob/main/tool%20examples/seco-1.png?raw=true)
-
-![sseco tool details selected](https://github.com/danxdz/editool_python/blob/main/tool%20examples/seco-2.png?raw=true)
+## SECO TOOLS
+![sseco tool details](https://github.com/danxdz/editool_python/blob/main/tool%20examples/seco-1.png?raw=true) | ![sseco tool details selected](https://github.com/danxdz/editool_python/blob/main/tool%20examples/seco-2.png?raw=true)
 
 
-DCSWISS
+
+
+***
+
+## DCSWISS
 ID | D1 | Ø D1 | P | L1 | L2 | L3 | D2 |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 167081 | M1.4 | 1.06 | 0.300 | 39.0 | 0.6 | 6 | 3.00 | 3 | 1.10
