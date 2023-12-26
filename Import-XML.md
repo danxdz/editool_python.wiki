@@ -1,4 +1,4 @@
-## DIN4000 type and "FRAISA" look like
+## DIN4000 and "FRAISA" format XML types
 
 XML examples:
 
