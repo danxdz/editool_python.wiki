@@ -6,8 +6,9 @@ XML examples:
 
 ["FRAISA"](https://github.com/danxdz/editool_python/blob/main/tool%20examples/15506610.xml)
 
-supported:
+supported as far:
 
-- FRAISA - XML or HyperMill XML
-- JONGEN
-- HOFFMAN GROUP 
+*  FRAISA - XML or HyperMill XML
+*  JONGEN
+*  HOFFMAN GROUP 
+*  CERATIZIT
