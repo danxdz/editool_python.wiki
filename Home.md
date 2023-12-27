@@ -10,6 +10,6 @@ Now, you can seamlessly fetch XML files and information from tool manufacturers'
 - Seamless Integration: Learn how to directly introduce your new tool clones into selected tool holders.
 - Productivity Boost: Optimize your workflow and save valuable time in tool creation and implementation.
 
-[https://www.youtube.com/watch?v=gAXpcI4HdC8](Custom tools and their perfect fit in the selected holders)
+[Custom tools and their perfect fit in the selected holders](https://www.youtube.com/watch?v=gAXpcI4HdC8)
 
 Turn data into action and enhance your efficiency in manufacturing!
